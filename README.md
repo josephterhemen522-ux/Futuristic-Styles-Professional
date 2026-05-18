@@ -1,0 +1,4 @@
+# Futuristic Styles Professional
+
+Build Command: pip install -r requirements.txt
+Start Command: gunicorn run:app
